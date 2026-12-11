@@ -1,0 +1,5 @@
+root = true
+
+[*.{cpp,cc,cxx,hpp,hh,hxx,h,ixx,cppm}]
+indent_style = tab
+tab_width = 4

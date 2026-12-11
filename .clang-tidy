@@ -1,0 +1,16 @@
+Checks: >
+  bugprone-*,
+  modernize-*,
+  performance-*,
+  readability-*,
+  -readability-magic-numbers,
+  -readability-identifier-length,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-exception-escape,
+  -bugprone-suspicious-missing-comma
+
+WarningsAsErrors: ""
+
+HeaderFilterRegex: "^(src|include)/.*"
+
+FormatStyle: file

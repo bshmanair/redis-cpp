@@ -1,0 +1,10 @@
+BasedOnStyle: LLVM
+Standard: Latest
+BreakTemplateDeclarations: Yes
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: None
+InsertBraces: true
+UseTab: ForIndentation
+IndentWidth: 4
+TabWidth: 4
+AccessModifierOffset: -4
